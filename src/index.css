@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+@theme {
+  --font-clicker: "Clicker Script", cursive;
+  --font-playfair: "Playfair Display", serif;
+  --text-hero: 13rem;
+}
