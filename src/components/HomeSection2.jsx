@@ -1,8 +1,8 @@
 import React from 'react'
 import CappucinnoImg from '../assets/cappuccino.png'
-import ChaiLatteImg from '../assets/chai-latte.png'
-import MacchiatoImg from '../assets/macchiato.png'
-import ExpressoImg from '../assets/expresso.png'
+import ChaiLatteImg from '../assets/Chai-Latte.png'
+import MacchiatoImg from '../assets/Macchiato.png'
+import ExpressoImg from '../assets/Expresso.png'
 
 const HomeSection2 = () => {
     return (
