@@ -13,7 +13,7 @@ const HomeSection1 = () => {
                 </div>
                 <div><img src={Coffee} alt="" /></div>
             </div>
-            <div><img className='h-[200px] w-[400px] mt-[-8%]' src={CoffeeBlast} alt="" /></div>
+            <div><img className='h-[200px] w-[400px] mt-[-8%]  ' src={CoffeeBlast} alt="" /></div>
         </div>
     )
 }

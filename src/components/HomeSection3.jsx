@@ -3,10 +3,13 @@ import CoffeeBeans1 from '../assets/coffee-beans1.png'
 import BestPrice from '../assets/best-price.png'
 import CoffeeCup from '../assets/coffee-cup.png'
 import HighQuality from '../assets/badge.png'
+import CoffeeBlast from '../assets/coffee-blast-img.png'
 
 const HomeSection3 = () => {
     return (
         <div className='py-16'>
+            <div className='flex justify-end'><img className='h-[200px] w-[400px] mt-[-8%] [transform:rotateX(180deg)_rotateY(180deg)] ' src={CoffeeBlast} alt="" /></div>
+
             <div className='text-center mb-10'>
                 <h1 className='text-[#6F4E37] text-5xl font-playfair font-bold m-4 '>Why are we different?</h1>
                 <p className='text-gray-500 font-playfair mb-4'>We don’t just make your coffee, we make your day!</p>
@@ -51,20 +54,20 @@ const HomeSection3 = () => {
                                 easy to afford</p>
 
                         </div>
-                        
+
                     </div>
 
 
 
                 </div>
-                
+
             </div>
             <div className='text-center mt-6 text-gray-600 font-playfair'>
-                            <p>Great ideas start with great coffee, Lets help you achieve that </p>
-                            <h1 className='text-[#6F4E37] text-3xl font-playfair font-bold m-4 '>Get started today.</h1>
-                        </div>
+                <p>Great ideas start with great coffee, Lets help you achieve that </p>
+                <h1 className='text-[#6F4E37] text-3xl font-playfair font-bold m-4 '>Get started today.</h1>
+            </div>
         </div>
-        
+
     )
 }
 
